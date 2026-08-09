@@ -11,6 +11,7 @@ export interface Experience {
 
 export interface Project {
   id: string;
+  image?: string;
   title: string;
   date: string;
   overview: string;
@@ -44,11 +45,10 @@ export const RESUME_DATA = {
   personal: {
     name: "Kumili Ganesh",
     role: "Frontend Engineer",
-    email: "ganeshkumili18@gmail.com",
-    phone: "+91 9392829327",
+    email: "Contact Me",
     linkedin: "linkedin.com/in/kumiliganesh",
     github: "github.com/ganesh2925",
-    portfolio: "ganesh2925.github.io/Portfolio_Responsive",
+    portfolio: "portfolio-os-iota-nine.vercel.app/",
     location: "Vizianagaram, India",
     summary:
       "Performance-driven Frontend Engineer with professional experience building high-fidelity, scalable, and responsive web applications. Proven track record within the modern React ecosystem, delivering clean architectural implementations and performance optimizations. Adept at bridging the gap between user interface engineering and backend services, including the integration of Generative AI systems and location APIs.",
@@ -119,6 +119,7 @@ export const RESUME_DATA = {
   projects: [
     {
       id: "proj_1",
+      image: "/project_images/ai-trip-planner.png",
       title: "EVAGUY — Personalized AI Trip Planner (Research Publication)",
       date: "June 2025",
       overview:
@@ -138,6 +139,7 @@ export const RESUME_DATA = {
     },
     {
       id: "proj_2",
+      image: "/project_images/phishing-url-detector.png",
       title: "Phishing URL Detector",
       date: "March 2025",
       overview:
@@ -156,6 +158,7 @@ export const RESUME_DATA = {
     },
     {
       id: "proj_3",
+      image: "/project_images/cheating-surveillance.svg",
       title: "Cheating Surveillance System",
       date: "March 2025",
       overview:
@@ -170,6 +173,7 @@ export const RESUME_DATA = {
     },
     {
       id: "proj_4",
+      image: "/project_images/maps-website.png",
       title: "Maps Website",
       date: "October 2024",
       overview:
@@ -179,6 +183,21 @@ export const RESUME_DATA = {
         "Navigation throughout the Real-Time World Map.",
         "Displays the shortest path between two destinations.",
         "Displays the time taken by different modes of transport (Traffic, Driving, Cycling, Walking).",
+      ],
+    },
+    {
+      id: "proj_5",
+      image: "/project_images/iPhone-16-pro-clone-website.png",
+      title: "iPhone 16 Pro Clone Website",
+      date: "January 2025",
+      overview:
+        "An immersive 3D web experience clone of the iPhone 16 Pro website, featuring sleek design, interactive 3D elements, and smooth animations.",
+      techStack: ["React.js", "Three.js", "GSAP", "Tailwind CSS"],
+      features: [
+        "Dynamic UI components built with ReactJS.",
+        "Stunning 3D graphics rendered using Three.js.",
+        "Smooth animations and transitions powered by GSAP.",
+        "Modern styling using Tailwind CSS.",
       ],
     },
   ],
@@ -221,16 +240,19 @@ export const RESUME_DATA = {
   achievements: [
     {
       id: "ach_1",
-      title: "Ranked 199 out of 2000+ teams in WebBuzz: Web Development Challenge",
+      title:
+        "Ranked 199 out of 2000+ teams in WebBuzz: Web Development Challenge",
       organizer: "CypherSage",
-      description: "Successfully participated in a competitive hackathon, applying skills in React, Express.js, and MongoDB to solve complex real-world problems under tight deadlines. Improved problem-solving, debugging, and collaboration skills while optimizing web applications for performance.",
-      certificateId: "CSCFWB3293"
+      description:
+        "Successfully participated in a competitive hackathon, applying skills in React, Express.js, and MongoDB to solve complex real-world problems under tight deadlines. Improved problem-solving, debugging, and collaboration skills while optimizing web applications for performance.",
+      certificateId: "CSCFWB3293",
     },
     {
       id: "ach_2",
       title: "Selected Presenter at Tech Expo (Top Projects out of 10,000)",
       organizer: "Parul University",
-      description: "Selected from over 10,000 projects to showcase 'Identifying Phishing Domain Using AI/ML' at the university Tech Expo. Presented innovative cybersecurity solutions and engaged with professors, tech industry professionals, and software engineers to discuss the impact of AI/ML on online security."
-    }
-  ]
+      description:
+        "Selected from over 10,000 projects to showcase 'Identifying Phishing Domain Using AI/ML' at the university Tech Expo. Presented innovative cybersecurity solutions and engaged with professors, tech industry professionals, and software engineers to discuss the impact of AI/ML on online security.",
+    },
+  ],
 };

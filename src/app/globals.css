@@ -56,3 +56,21 @@ img {
   -webkit-user-select: none;
   pointer-events: none;
 }
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #resume-content, #resume-content * {
+    visibility: visible;
+  }
+  #resume-content {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    transform: none !important;
+    margin: 0;
+    padding: 0;
+  }
+}
